@@ -36,7 +36,7 @@ echo.
 set /p "interface=Interface #: "
 
 cls
-echo Excal Is In Your Command
+echo Skid Is In Your Command
 echo.
 echo IP Dump
 echo -------
